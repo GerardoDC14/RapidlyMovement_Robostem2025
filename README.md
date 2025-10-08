@@ -33,7 +33,7 @@ Rapidly_Movement/
 ### Overview
 
 The firmware implements a **differential-drive controller** using signals from a FlySky or compatible RC receiver through **PPM decoding**.  
-It reads channels for throttle and steering, applies smoothing via **Exponential Moving Average (EMA)**, and converts stick input into PWM commands for four DC motors (two per side).
+It reads channels for throttle and steering, applies smoothing via **Exponential Moving Average (EMA)**, and converts stick input into PWM commands for four BLDC motors (two per side).
 
 ### Main Features
 
