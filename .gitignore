@@ -1,0 +1,40 @@
+# Python cache and temp files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# Arduino build outputs
+*.hex
+*.elf
+*.bin
+*.map
+*.dmp
+*.o
+
+# IDE configs
+.vscode/
+.idea/
+
+# Build and dist
+build/
+dist/
+*.egg-info/
+
+# Local configs
+*.ini
+*.cfg
+*.json
