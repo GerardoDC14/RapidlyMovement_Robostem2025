@@ -1,17 +1,4 @@
 #!/usr/bin/env python3
-"""
-Interfaz Gráfica de Telemetría del Robot (Arduino + PySerial)
-
-Este programa muestra en tiempo real la información enviada por el Arduino:
-- Estado de los motores (adelante / atrás / detenido)
-- Magnitudes PWM y direcciones
-- Flechas visuales del movimiento del robot
-- Gráficas en vivo con matplotlib para analizar v (avance) y w (giro)
-
-Requisitos:
-    pip install pyserial matplotlib
-"""
-
 import argparse, queue, re, sys, threading, time, math, json, collections
 
 # --- Tkinter para GUI ---
